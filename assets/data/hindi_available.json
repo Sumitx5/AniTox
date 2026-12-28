@@ -801,6 +801,117 @@
           }
         }
       ]
+    },
+    {
+      "ani_id": 115230,
+      "title_eng": "Tower of God",
+      "season": 1,
+      "episodes": [
+        {
+          "ep": 1,
+          "servers": {
+            "StreamNode": "https://player.nekomux.com/episode/12894",
+            "Server 2": "https://ravok.buzz/video/c8720c9e82b818798e7b391fd62adf33",
+            "Abyss": "https://animesalt.at/player/abyss/Mzc5NS4zNGY4ZmViZGVkNGMxMGQ0OTIzYTA2MDVlZGY0MmI2Ng"
+          }
+        },
+        {
+          "ep": 2,
+          "servers": {
+            "StreamNode": "https://player.nekomux.com/episode/17149",
+            "Server 2": "https://ravok.buzz/video/a8578be2fe9a67d039ee7b4f18697286",
+            "Abyss": "https://animesalt.at/player/abyss/Mzc5Ni45MTJkMTQ0YWQ3YWRmMzA4NDYzYTU2MjY0MDc1YWJkZg"
+          }
+        },
+        {
+          "ep": 3,
+          "servers": {
+            "StreamNode": "https://player.nekomux.com/episode/12895",
+            "Server 2": "https://ravok.buzz/video/a45613e8740e38fe7d019d79fbf8712b",
+            "Abyss": "https://animesalt.at/player/abyss/Mzc5Ny42YmY1OWQxMjgxNzk1YzcxOTMyNTM3NzgxZmE5ZDM4YQ"
+          }
+        },
+        {
+          "ep": 4,
+          "servers": {
+            "StreamNode": "https://player.nekomux.com/episode/12896",
+            "Server 2": "https://ravok.buzz/video/279dc09a13b9dc662c574a804d650d95",
+            "Abyss": "https://animesalt.at/player/abyss/Mzc5OC4xNDJhYWFkYjA0NDE1ZjQ2YWM5N2E5OTRhOWNjYjVmNg"
+          }
+        },
+        {
+          "ep": 5,
+          "servers": {
+            "StreamNode": "https://player.nekomux.com/episode/12897",
+            "Server 2": "https://ravok.buzz/video/2e945b99f24f789d68d85ee332131c93",
+            "Abyss": "https://animesalt.at/player/abyss/Mzc5OS5jZGEzMzU1ODhjNTdkYjRjZTcyM2E4Mzk4Nzg1ZjhlOQ"
+          }
+        },
+        {
+          "ep": 6,
+          "servers": {
+            "StreamNode": "https://player.nekomux.com/episode/12898",
+            "Server 2": "https://ravok.buzz/video/0d8e7181cecfb125aee394596b658287",
+            "Abyss": "https://animesalt.at/player/abyss/MzgwMC42MTA5MTJmNWJiNzc2NWM0ZWQ5NTA3OWY3MjUwNDc3MA"
+          }
+        },
+        {
+          "ep": 7,
+          "servers": {
+            "StreamNode": "https://player.nekomux.com/episode/12899",
+            "Server 2": "https://ravok.buzz/video/2df41f38afef75d8c599483001daf2e1",
+            "Abyss": "https://animesalt.at/player/abyss/MzgwMS45YTYwZTQ5NTk5MTgxNTMzMTY1MTVjMjgxYTYwN2YyNg"
+          }
+        },
+        {
+          "ep": 8,
+          "servers": {
+            "StreamNode": "https://player.nekomux.com/episode/12900",
+            "Server 2": "https://ravok.buzz/video/f416d0fbce436dde50730df3a12bba3b",
+            "Abyss": "https://animesalt.at/player/abyss/MzgwMi43ZjQzZTYxZGFhNzNkYWE4ZGEyYTU4Y2ZkNDAyYzQxZA"
+          }
+        },
+        {
+          "ep": 9,
+          "servers": {
+            "StreamNode": "https://player.nekomux.com/episode/12901",
+            "Server 2": "https://ravok.buzz/video/65f4086dbc18fa214f5a7a49bf55b981",
+            "Abyss": "https://animesalt.at/player/abyss/MzgwMy5lMjY5OGU3MmFmMDQ5M2I1NjI1NGY2OGJmZmQwODQ1Yw"
+          }
+        },
+        {
+          "ep": 10,
+          "servers": {
+            "StreamNode": "https://player.nekomux.com/episode/12902",
+            "Server 2": "https://ravok.buzz/video/5a20abd7831fa1ebd199086e4a69a49a",
+            "Abyss": "https://animesalt.at/player/abyss/MzgwNC4yOWNiYTg2ZWYyMWRhNjI4YTNmYjRjYjI0OWE3ZmY4Mg"
+          }
+        },
+        {
+          "ep": 11,
+          "servers": {
+            "StreamNode": "https://player.nekomux.com/episode/12903",
+            "Server 2": "https://ravok.buzz/video/a82ed528e2511d3232d2c92e274ffe31",
+            "Abyss": "https://animesalt.at/player/abyss/MzgwNS4wNTA3Y2JlMjM0NjFkY2E3ZDkyYzQ3MDNmNjI2NGY2ZA"
+          }
+        },
+        {
+          "ep": 12,
+          "servers": {
+            "StreamNode": "https://player.nekomux.com/episode/12904",
+            "Server 2": "https://ravok.buzz/video/8be904ad045c578053fc6052578f9324",
+            "Abyss": "https://animesalt.at/player/abyss/MzgwNi42YWZkYzE1OTNkNjU5OWE5MGRhMzRkNmFjODhmNGU2MA"
+          }
+        },
+        {
+          "ep": 13,
+          "servers": {
+            "StreamNode": "https://player.nekomux.com/episode/12905",
+            "Server 2": "https://ravok.buzz/video/631fe0c7519b232b0a0f6b965af015a9",
+            "Abyss": "https://animesalt.at/player/abyss/MzgwNy4zMTdhYWRkMmE3YjRiODdhYmY3ZTgxZjgzMWFhZWViNQ"
+          }
+        }
+      ]
     }
   ]
 }
