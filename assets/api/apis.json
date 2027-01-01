@@ -1,5 +1,5 @@
 {
-    "ZoKo": "https://zokoanime.video/stream/ani/{id}/{ep}/{sub}?color=fb7185",
+    "ZoKo": "https://zokoanime.video/stream/ani/{id}/{ep}/{sub}",
     "AniKoto": "https://megaplay.buzz/stream/ani/{id}/{ep}/{sub}",
-    "KiWi": "https://zokoanime.video/kivi/ani/{id}/{ep}/{sub}?color=fb7185"
+    "KiWi": "https://zokoanime.video/kivi/ani/{id}/{ep}/{sub}"
 }
